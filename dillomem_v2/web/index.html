@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DilloMem V2 — Społeczność, Galerie, Plany</title>
+  <style>
+    body{font-family:system-ui,sans-serif;background:#0b120e;color:#e8f5e9;margin:0;padding:16px}
+    .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-bottom:1px solid #243b2c;padding-bottom:12px;margin-bottom:16px}
+    .btn{background:#9eff00;color:#08100a;border:0;border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer;text-decoration:none}
+    .btn.sec{background:#18261d;color:#d6f5dc;border:1px solid #2f4d39}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+    .card{background:#111a14;border:1px solid #233829;border-radius:14px;padding:14px}
+    input,select{background:#0b120e;color:#e8f5e9;border:1px solid #2f4d39;border-radius:8px;padding:8px;width:100%;box-sizing:border-box;margin:4px 0}
+    .muted{color:#9db5a3;font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <strong>DilloMem V2</strong>
+    <a class="btn sec" href="#panel-klienta">Panel Klienta</a>
+    <a class="btn sec" href="#galeria">Najlepsze Memy</a>
+    <a class="btn sec" href="#grupy">Grupy i Znajomi</a>
+    <a class="btn sec" href="#cennik">Plany i Limity</a>
+    <a class="btn sec" href="#panel-admina">Panel Admina</a>
+    <a class="btn" href="https://dillocrocodillo.ai.studio/" target="_blank" rel="noopener">Społeczność DCD</a>
+    <a class="btn sec" id="pumpBtn" href="https://pump.fun/" target="_blank" rel="noopener">Pump.fun</a>
+  </div>
+
+  <section id="panel-klienta" class="card">
+    <h2>Panel Klienta (Ukryte dane osobowe)</h2>
+    <p class="muted">Widoczny publicznie jest tylko Twój memiczny nick i miniaturka profilowa. E-mail pozostaje ukryty.</p>
+    <div class="grid">
+      <div>
+        <label>Wgraj z galerii lub aparatu (mem / rolka):</label>
+        <input type="file" id="mediaInput" accept="image/*,video/*" capture="environment" />
+        <select id="mediaType">
+          <option value="meme">Przetwórz jako Mem 1:1</option>
+          <option value="reel">Przetwórz jako Rolkę 9:16</option>
+        </select>
+        <button class="btn" onclick="alert('Podpięto plik do kolejki przetwarzania w MTC OS / DilloMem V2')">Utwórz i zapisz w galerii</button>
+      </div>
+      <div>
+        <label>Kontakt zewnętrzny / znajomi:</label>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px">
+          <a class="btn sec" href="https://m.me/" target="_blank" rel="noopener">Messenger</a>
+          <a class="btn sec" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+        <label style="margin-top:10px;display:block">
+          <input type="checkbox" id="hasPump" onchange="togglePump()" style="width:auto" /> Mam już profil na Pump.fun (pokaż link do mintu/monety)
+        </label>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria" class="card" style="margin-top:12px">
+    <h2>Ogólna galeria — Najlepsze memy (głosy i komentarze)</h2>
+    <div class="grid">
+      <div class="card">
+        <strong>Udostępnianie w social media:</strong>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px">
+          <a class="btn sec" href="https://x.com/intent/tweet?text=DilloMem" target="_blank" rel="noopener">X</a>
+          <a class="btn sec" href="https://www.facebook.com/sharer/sharer.php" target="_blank" rel="noopener">Facebook</a>
+          <a class="btn sec" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+          <a class="btn sec" href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+        </div>
+      </div>
+      <div class="card">
+        <strong>Przesyłanie memów między użytkownikami</strong>
+        <input placeholder="Wpisz memiczny nick odbiorcy" />
+        <button class="btn sec" onclick="alert('Wysłano mem do znajomego (rekord w meme_transfers)')">Wyślij mem</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="grupy" class="card" style="margin-top:12px">
+    <h2>Grupy społecznościowe i znajomi</h2>
+    <p class="muted">Twórz prywatne lub publiczne grupy memowe i przekierowuj znajomych do społeczności DilloCrocoDillo.</p>
+    <a class="btn" href="https://dillocrocodillo.ai.studio/" target="_blank" rel="noopener">Przejdź do społeczności DCD</a>
+  </section>
+
+  <section id="cennik" class="card" style="margin-top:12px">
+    <h2>Aktywne plany i limity (Stripe: acct_1UqISfK7iRaTfhe7)</h2>
+    <div class="grid">
+      <div class="card"><h3>FREE — 0 zł</h3><p>0 memów / 0 rolek, 2 pobrania, 2 udostępnienia, jakość 720p.</p></div>
+      <div class="card"><h3>PRO — 29 zł / mies.</h3><p>50 memów / 5 rolek, 40 pobrań, 35 udostępnień, jakość 1080p.</p></div>
+      <div class="card"><h3>STUDIO — 79 zł / mies.</h3><p>140 memów / 20 rolek, 120 pobrań, 100 udostępnień, jakość 4K.</p></div>
+    </div>
+    <p class="muted">Każdy pakiet wyświetla realne limity z konfiguracji DilloMem / MTC OS (nie stare wartości z Base44).</p>
+  </section>
+
+  <section id="panel-admina" class="card" style="margin-top:12px">
+    <h2>Panel Admina</h2>
+    <p class="muted">Dostęp wyłącznie dla uprawnionych kont (m.in. <code>rec.global2@gmail.com</code> oraz administratorzy z profilu Base44). Funkcje: moderacja memów, zarządzanie grupami, podgląd statusów Stripe i limitów.</p>
+  </section>
+
+  <script>
+    function togglePump() {
+      const checked = document.getElementById("hasPump").checked;
+      const btn = document.getElementById("pumpBtn");
+      btn.href = checked ? "https://pump.fun/create" : "https://pump.fun/";
+      btn.textContent = checked ? "Pump.fun: Utwórz monetę / Mint" : "Pump.fun: Utwórz profil";
+    }
+  </script>
+</body>
+</html>

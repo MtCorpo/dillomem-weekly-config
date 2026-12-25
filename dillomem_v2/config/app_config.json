@@ -1,0 +1,50 @@
+{
+  "app_name": "DilloMem V2",
+  "ecosystem": "DilloCrocoDillo (DCD) / MTC Grupa",
+  "legal_form": "Jednoosobowa działalność nierejestrowana (JODN)",
+  "creator": "Danoel lesniak (Daniel Leśniak)",
+  "contact_email": "mtcgrupa@hotmail.com",
+  "admin_login_emails": ["rec.global2@gmail.com"],
+  "dcd_community_url": "https://dillocrocodillo.ai.studio/",
+  "stripe_account": "acct_1UqISfK7iRaTfhe7",
+  "currency": "PLN",
+  "plans": {
+    "FREE": {
+      "price_pln": 0,
+      "memes_limit": 0,
+      "reels_limit": 0,
+      "downloads_limit": 2,
+      "shares_limit": 2,
+      "quality": "720p",
+      "description": "Podgląd społeczności, ranking, 2 pobrania i 2 udostępnienia, jakość 720p."
+    },
+    "PRO": {
+      "price_pln": 29,
+      "memes_limit": 50,
+      "reels_limit": 5,
+      "downloads_limit": 40,
+      "shares_limit": 35,
+      "quality": "1080p",
+      "description": "50 memów i 5 rolek, 40 pobrań, 35 udostępnień, jakość 1080p."
+    },
+    "STUDIO": {
+      "price_pln": 79,
+      "memes_limit": 140,
+      "reels_limit": 20,
+      "downloads_limit": 120,
+      "shares_limit": 100,
+      "quality": "4k",
+      "description": "140 memów i 20 rolek, 120 pobrań, 100 udostępnień, jakość 4K."
+    }
+  },
+  "pump_fun": {
+    "create_profile_url": "https://pump.fun/",
+    "create_coin_url": "https://pump.fun/create"
+  },
+  "social_targets": ["x", "facebook", "instagram", "tiktok", "messenger", "whatsapp"],
+  "privacy_defaults": {
+    "hide_personal_data": true,
+    "auto_meme_nick": true,
+    "auto_avatar": true
+  }
+}
