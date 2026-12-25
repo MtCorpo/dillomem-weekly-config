@@ -1,0 +1,49 @@
+{
+  "brand": "DilloMem",
+  "app_id": "6b24b1",
+  "version": "v1.2-weekly",
+  "period": "weekly",
+  "timezone": "Europe/Warsaw",
+  "plans": {
+    "free": {
+      "price_pln": 0,
+      "trial_total_generations": 3,
+      "memes_per_week": 0,
+      "reels_per_week": 0,
+      "downloads_per_week": 2,
+      "shares_per_week": 2,
+      "max_resolution": "720p",
+      "watermark_removable": false,
+      "addons_enabled": false
+    },
+    "pro": {
+      "price_pln": 29,
+      "memes_per_week": 50,
+      "reels_per_week": 5,
+      "downloads_per_week": 40,
+      "shares_per_week": 35,
+      "max_resolution": "1080p",
+      "watermark_removable": false,
+      "addons_enabled": true
+    },
+    "studio": {
+      "price_pln": 79,
+      "memes_per_week": 140,
+      "reels_per_week": 20,
+      "downloads_per_week": 120,
+      "shares_per_week": 100,
+      "max_resolution": "4k",
+      "watermark_removable": true,
+      "addons_enabled": true
+    }
+  },
+  "future_addons": {
+    "status": "scheduled",
+    "eta_days": 5,
+    "items": [
+      "watermark_removal_pack",
+      "extra_4k_export_pack",
+      "batch_share_boost"
+    ]
+  }
+}
