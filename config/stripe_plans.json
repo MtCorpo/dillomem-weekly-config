@@ -1,0 +1,22 @@
+{
+  "account_id": "acct_1UqISfK7iRaTfhe7",
+  "currency": "PLN",
+  "billing_period": "weekly",
+  "plans": {
+    "free": {
+      "price_pln": 0,
+      "stripe_price_id": null,
+      "plans_json_key": "free"
+    },
+    "pro": {
+      "price_pln": 29,
+      "stripe_price_id": "REPLACE_WITH_STRIPE_PRICE_PRO",
+      "plans_json_key": "pro"
+    },
+    "studio": {
+      "price_pln": 79,
+      "stripe_price_id": "REPLACE_WITH_STRIPE_PRICE_STUDIO",
+      "plans_json_key": "studio"
+    }
+  }
+}
