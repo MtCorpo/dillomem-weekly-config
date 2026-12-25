@@ -1,0 +1,20 @@
+name: DilloMem V2 CI & Safety Check
+
+on:
+  pull_request:
+    branches: [ main, dcd-dillomem-menu ]
+  push:
+    branches: [ main, dcd-dillomem-menu ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate config & run test DB smoke test
+        run: |
+          python -m json.tool dillomem_v2/config/app_config.json > /dev/null
+          python dillomem_v2/tests/seed_and_test.py
